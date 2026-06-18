@@ -1,0 +1,5 @@
+Laptop ASUS Vivobook,8500000.0,5
+Smartphone Samsung A54,5200000.0,10
+Mouse Wireless Logitech,150000.0,25
+Keyboard Mechanical,450000.0,12
+Monitor LED 24 Inch,1850000.0,7
